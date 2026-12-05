@@ -477,8 +477,8 @@ export default function App() {
                         <div className="w-10 h-10 bg-indigo-50 dark:bg-indigo-900/20 rounded-lg mb-4 flex items-center justify-center">
                           <Printer className="w-6 h-6 text-indigo-600 dark:text-indigo-400" />
                         </div>
-                        <h3 className="font-semibold text-slate-800 dark:text-slate-100">Print Kro Free Login</h3>
-                        <p className="text-sm text-slate-500 dark:text-slate-400 mb-4 mt-1">Access CSC Tool Print Kro Free member dashboard login for instant printing utilities and citizen services.</p>
+                        <h3 className="font-semibold text-slate-800 dark:text-slate-100">Print Kro Login</h3>
+                        <p className="text-sm text-slate-500 dark:text-slate-400 mb-4 mt-1">Access CSC Tool Print Kro member dashboard login for instant printing utilities and citizen services.</p>
                         <a 
                           href="https://print.csctool.info/dashboard/login.php" 
                           target="_blank" 
@@ -486,6 +486,22 @@ export default function App() {
                           className="w-full py-2 bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 text-xs font-bold uppercase tracking-wider rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors flex items-center justify-center gap-1.5"
                         >
                           <span>Open Print Kro Login</span>
+                          <ExternalLink className="w-3.5 h-3.5" />
+                        </a>
+                      </div>
+                      <div className="bg-white dark:bg-slate-900 p-6 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm hover:border-sky-200 dark:hover:border-sky-900 transition-colors">
+                        <div className="w-10 h-10 bg-sky-50 dark:bg-sky-900/20 rounded-lg mb-4 flex items-center justify-center">
+                          <Zap className="w-6 h-6 text-sky-600 dark:text-sky-400" />
+                        </div>
+                        <h3 className="font-semibold text-slate-800 dark:text-slate-100">SuperFast Login</h3>
+                        <p className="text-sm text-slate-500 dark:text-slate-400 mb-4 mt-1">Access SuperFast Portal user login for instant document processing, card printing, and utilities.</p>
+                        <a 
+                          href="https://superfast.run.place/user_login.php" 
+                          target="_blank" 
+                          rel="noopener noreferrer"
+                          className="w-full py-2 bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 text-xs font-bold uppercase tracking-wider rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors flex items-center justify-center gap-1.5"
+                        >
+                          <span>Open SuperFast Login</span>
                           <ExternalLink className="w-3.5 h-3.5" />
                         </a>
                       </div>
@@ -529,6 +545,13 @@ export default function App() {
                           <div className="flex items-center gap-2">
                             <Printer className="w-4 h-4 text-indigo-500" />
                             <span className="text-sm font-medium text-slate-600 dark:text-slate-300">Print Kro (CSC Tool)</span>
+                          </div>
+                          <span className="text-[10px] font-bold bg-emerald-100 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-400 px-2 py-0.5 rounded tracking-wider uppercase transition-colors">ACTIVE</span>
+                        </div>
+                        <div className="flex items-center justify-between">
+                          <div className="flex items-center gap-2">
+                            <Zap className="w-4 h-4 text-sky-500" />
+                            <span className="text-sm font-medium text-slate-600 dark:text-slate-300">SuperFast Portal</span>
                           </div>
                           <span className="text-[10px] font-bold bg-emerald-100 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-400 px-2 py-0.5 rounded tracking-wider uppercase transition-colors">ACTIVE</span>
                         </div>
@@ -1047,6 +1070,25 @@ export default function App() {
                           <ExternalLink className="w-3.5 h-3.5" />
                         </a>
                       </div>
+                      <div className="bg-white dark:bg-slate-900 p-6 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm hover:border-rose-200 dark:hover:border-rose-900 transition-colors">
+                        <div className="flex items-center justify-between mb-4">
+                          <div className="w-10 h-10 bg-rose-50 dark:bg-rose-900/20 rounded-lg flex items-center justify-center">
+                            <Server className="w-6 h-6 text-rose-600 dark:text-rose-400" />
+                          </div>
+                          <span className="text-[10px] font-bold bg-emerald-100 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-400 px-2 py-0.5 rounded tracking-wider uppercase">ONLINE</span>
+                        </div>
+                        <h3 className="font-semibold text-slate-800 dark:text-slate-100">LL Reg. Login</h3>
+                        <p className="text-sm text-slate-500 dark:text-slate-400 mb-4 mt-1">AxonLife LL registration authentication portal and administrative access console.</p>
+                        <a 
+                          href="https://axonlife.site/#auth-section" 
+                          target="_blank" 
+                          rel="noopener noreferrer"
+                          className="w-full py-2 bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 text-xs font-bold uppercase tracking-wider rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors flex items-center justify-center gap-1.5"
+                        >
+                          <span>Open LL Reg. Login</span>
+                          <ExternalLink className="w-3.5 h-3.5" />
+                        </a>
+                      </div>
                     </div>
                   </div>
 
@@ -1080,6 +1122,13 @@ export default function App() {
                           <div className="flex items-center gap-2">
                             <Server className="w-4 h-4 text-emerald-500" />
                             <span className="text-sm font-medium text-slate-600 dark:text-slate-300">Only Birth (CRSORGI)</span>
+                          </div>
+                          <span className="text-[10px] font-bold bg-emerald-100 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-400 px-2 py-0.5 rounded tracking-wider uppercase transition-colors">ACTIVE</span>
+                        </div>
+                        <div className="flex items-center justify-between">
+                          <div className="flex items-center gap-2">
+                            <Server className="w-4 h-4 text-rose-500" />
+                            <span className="text-sm font-medium text-slate-600 dark:text-slate-300">LL Reg. (AxonLife)</span>
                           </div>
                           <span className="text-[10px] font-bold bg-emerald-100 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-400 px-2 py-0.5 rounded tracking-wider uppercase transition-colors">ACTIVE</span>
                         </div>
