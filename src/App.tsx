@@ -886,20 +886,35 @@ export default function App() {
                         </a>
                       </div>
 
-                      <div className="bg-white dark:bg-slate-900 p-6 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm hover:border-blue-200 dark:hover:border-blue-900 transition-colors">
+                      <div className="bg-white dark:bg-slate-900 p-6 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm hover:border-rose-200 dark:hover:border-rose-900 transition-colors">
                         <div className="w-10 h-10 bg-rose-50 dark:bg-rose-900/20 rounded-lg mb-4 flex items-center justify-center">
                           <CreditCard className="w-6 h-6 text-rose-600 dark:text-rose-400" />
                         </div>
                         <h3 className="font-semibold text-slate-800 dark:text-slate-100">e-Challan Payment</h3>
                         <p className="text-sm text-slate-500 dark:text-slate-400 mb-4 mt-1">Check online traffic violation notices and pay pending e-challans instantly.</p>
-                        <a 
-                          href="https://echallan.parivahan.gov.in/" 
-                          target="_blank" 
-                          rel="noopener noreferrer"
-                          className="w-full py-2 bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 text-xs font-bold uppercase tracking-wider rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors flex items-center justify-center"
-                        >
-                          Pay e-Challan
-                        </a>
+                        <div className="space-y-2">
+                          <a 
+                            href="https://echallan.parivahan.nic.in/challan/challan-services" 
+                            target="_blank" 
+                            rel="noopener noreferrer"
+                            className="w-full py-2 bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 text-xs font-bold uppercase tracking-wider rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors flex items-center justify-center gap-1.5"
+                          >
+                            <span>Pay e-Challan</span>
+                            <ExternalLink className="w-3.5 h-3.5" />
+                          </a>
+                          <div className="flex items-center justify-between text-[11px] text-slate-400 dark:text-slate-500 px-1 pt-1">
+                            <span>Alternative:</span>
+                            <a 
+                              href="https://echallan.parivahan.gov.in/" 
+                              target="_blank" 
+                              rel="noopener noreferrer" 
+                              className="text-rose-600 dark:text-rose-400 hover:underline flex items-center gap-1"
+                            >
+                              <span>echallan.parivahan.gov.in</span>
+                              <ExternalLink className="w-3 h-3" />
+                            </a>
+                          </div>
+                        </div>
                       </div>
 
                       <div className="bg-white dark:bg-slate-900 p-6 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm hover:border-purple-200 dark:hover:border-purple-900 transition-colors">
