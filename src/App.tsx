@@ -1143,6 +1143,44 @@ export default function App() {
                           <ExternalLink className="w-3.5 h-3.5" />
                         </a>
                       </div>
+                      <div className="bg-white dark:bg-slate-900 p-6 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm hover:border-teal-200 dark:hover:border-teal-900 transition-colors">
+                        <div className="flex items-center justify-between mb-4">
+                          <div className="w-10 h-10 bg-teal-50 dark:bg-teal-900/20 rounded-lg flex items-center justify-center">
+                            <FileText className="w-6 h-6 text-teal-600 dark:text-teal-400" />
+                          </div>
+                          <span className="text-[10px] font-bold bg-emerald-100 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-400 px-2 py-0.5 rounded tracking-wider uppercase">ONLINE</span>
+                        </div>
+                        <h3 className="font-semibold text-slate-800 dark:text-slate-100">MH eGazette Login</h3>
+                        <p className="text-sm text-slate-500 dark:text-slate-400 mb-4 mt-1">Maharashtra e-Gazette official portal for gazette search, notifications, and online services.</p>
+                        <a 
+                          href="https://egazzete.mahaonline.gov.in/Forms/GazetteSearch.aspx" 
+                          target="_blank" 
+                          rel="noopener noreferrer"
+                          className="w-full py-2 bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 text-xs font-bold uppercase tracking-wider rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors flex items-center justify-center gap-1.5"
+                        >
+                          <span>Open MH eGazette</span>
+                          <ExternalLink className="w-3.5 h-3.5" />
+                        </a>
+                      </div>
+                      <div className="bg-white dark:bg-slate-900 p-6 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm hover:border-sky-200 dark:hover:border-sky-900 transition-colors">
+                        <div className="flex items-center justify-between mb-4">
+                          <div className="w-10 h-10 bg-sky-50 dark:bg-sky-900/20 rounded-lg flex items-center justify-center">
+                            <Search className="w-6 h-6 text-sky-600 dark:text-sky-400" />
+                          </div>
+                          <span className="text-[10px] font-bold bg-emerald-100 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-400 px-2 py-0.5 rounded tracking-wider uppercase">ONLINE</span>
+                        </div>
+                        <h3 className="font-semibold text-slate-800 dark:text-slate-100">MH eGazette Status Check</h3>
+                        <p className="text-sm text-slate-500 dark:text-slate-400 mb-4 mt-1">Maharashtra e-Gazette citizen application status tracking portal and verification check.</p>
+                        <a 
+                          href="https://egazzete.mahaonline.gov.in/FORMS/CitizenApplicationStatus.aspx?MenuID=1134" 
+                          target="_blank" 
+                          rel="noopener noreferrer"
+                          className="w-full py-2 bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 text-xs font-bold uppercase tracking-wider rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors flex items-center justify-center gap-1.5"
+                        >
+                          <span>Check Status</span>
+                          <ExternalLink className="w-3.5 h-3.5" />
+                        </a>
+                      </div>
                     </div>
                   </div>
 
@@ -1197,6 +1235,20 @@ export default function App() {
                           <div className="flex items-center gap-2">
                             <Server className="w-4 h-4 text-indigo-500" />
                             <span className="text-sm font-medium text-slate-600 dark:text-slate-300">UC Client (SimpleCloud)</span>
+                          </div>
+                          <span className="text-[10px] font-bold bg-emerald-100 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-400 px-2 py-0.5 rounded tracking-wider uppercase transition-colors">ACTIVE</span>
+                        </div>
+                        <div className="flex items-center justify-between">
+                          <div className="flex items-center gap-2">
+                            <FileText className="w-4 h-4 text-teal-500" />
+                            <span className="text-sm font-medium text-slate-600 dark:text-slate-300">MH eGazette (MahaOnline)</span>
+                          </div>
+                          <span className="text-[10px] font-bold bg-emerald-100 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-400 px-2 py-0.5 rounded tracking-wider uppercase transition-colors">ACTIVE</span>
+                        </div>
+                        <div className="flex items-center justify-between">
+                          <div className="flex items-center gap-2">
+                            <Search className="w-4 h-4 text-sky-500" />
+                            <span className="text-sm font-medium text-slate-600 dark:text-slate-300">MH eGazette Status</span>
                           </div>
                           <span className="text-[10px] font-bold bg-emerald-100 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-400 px-2 py-0.5 rounded tracking-wider uppercase transition-colors">ACTIVE</span>
                         </div>
